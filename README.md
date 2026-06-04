@@ -366,7 +366,3 @@ This project was developed as part of a professional portfolio demonstrating pra
 The project showcases end-to-end quality improvement practices including process analysis, root cause investigation, risk assessment, KPI management, process standardization, and sustainability planning.
 
 ---
-
-**Author:** Abdullah Ahmad  
-**Field:** QA/QC | Quality Management | Six Sigma | Operational Excellence  
-**Project Type:** End-to-End Six Sigma DMAIC Quality Improvement Project
