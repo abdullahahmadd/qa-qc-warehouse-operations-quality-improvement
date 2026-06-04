@@ -2,6 +2,12 @@
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yourusername.warehouse-operations-quality-improvement-dmaic)
 ![Methodology](https://img.shields.io/badge/Methodology-Six%20Sigma%20DMAIC-blue)
+![Six Sigma](https://img.shields.io/badge/Six%20Sigma-Process%20Improvement-blue)
+![QA/QC](https://img.shields.io/badge/QA%2FQC-Construction-orange)
+![DMAIC](https://img.shields.io/badge/DMAIC-Methodology-success)
+![Lean Six Sigma](https://img.shields.io/badge/Lean-Six%20Sigma-yellow)
+![Root Cause Analysis](https://img.shields.io/badge/Root%20Cause-Analysis-red)
+![Process Mapping](https://img.shields.io/badge/Process-Mapping-informational)
 
 ---
 
