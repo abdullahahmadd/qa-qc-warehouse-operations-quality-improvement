@@ -1,4 +1,4 @@
-# Warehouse Operations Quality Improvement Using Six Sigma DMAIC
+# Warehouse Operations Quality Improvement (QA/QC)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yourusername.warehouse-operations-quality-improvement-dmaic)
 ![Methodology](https://img.shields.io/badge/Methodology-Six%20Sigma%20DMAIC-blue)
